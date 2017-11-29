@@ -1,0 +1,1 @@
+* TOUTES les valeurs doivent être placées dans un fichier de configuration JSON (et même deux : l'un avec la config "centrale" notamment l'emplacement du fichier de config des valeurs par défaut des parties notamment la carte à employer) plus des fichiers de config avec les cartes
