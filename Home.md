@@ -20,7 +20,7 @@ Tous les résultats sont sortis en texte (pour le futur système de mail) et ens
 
 * remplacer le système d'accès direct en mode texte par un échange de JSON (le client est toujours un truc de test annexe)
 
-* Gestion de la sécurité : mot de passe, encryption etc. (sans doute rudimentaire avec les mails... à faire mieux avec le JSON)
+* Gestion de la sécurité : mot de passe, encryption etc. (sans doute rudimentaire avec les mails... à faire mieux avec le JSON). Utiliser jwt sans doute car il a des bindings java et python
 
 * l'ensemble est déployé dans un package (RPM et DEB) avec la dépendance python3 et sqlite3
 
