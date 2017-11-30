@@ -12,18 +12,22 @@ Tous les résultats sont sortis en texte (pour le futur système de mail) et ens
 
 * Gestion du timing : après un certain temps (paramétrable dans le début de la partie) on considère le désordre civil patent.
 
-* le système est positionné dans un serveur capable de recevoir les infos par simple texte (de la forme pays: et liste des ordres, un par ligne). Il peut être ensuite interrogé pour répondre le JSON de résultat. Le client est juste un truc perso pour test
+* le système est positionné dans un serveur capable de recevoir les infos par simple texte (de la forme pays: et liste des ordres, un par ligne). Il peut être ensuite interrogé pour répondre le texte de résultat. Le client est juste un truc perso pour test
 
 * le système peut recevoir des mails et y répondre (mails avec des ordres et mails interrogeant sur l'état de la session, il répond automatiquement quand un tour est échu avec les infos précédentes)
 
 * le système peut recevoir des ordres d'ajustements en automne.
 
-* remplacer le système d'accès direct en mode texte par un échange de JSON (le client est toujours un truc de test annexe)
+* gérer le "commencement" d'une partie avec premier mail (ou texte) indiquant le pays désiré, le mail de retour (si voulu) un token de partie si on veut rejoindre un truc en cours et potentiellement les options de carte et de règles (au début tout à défaut).
 
-* Gestion de la sécurité : mot de passe, encryption etc. (sans doute rudimentaire avec les mails... à faire mieux avec le JSON). Utiliser jwt sans doute car il a des bindings java et python
+* remplacer le système d'accès direct en mode texte par un échange de JSON (le client est toujours un truc de test annexe)
 
 * l'ensemble est déployé dans un package (RPM et DEB) avec la dépendance python3 et sqlite3
 
 * (projet externe) une appli android qui accède au serveur et guide dans la rédaction des ordres en fonction de l'état de la session. En persistance elle ne gère que le token de la partie et la recharge quand elle est lancée en appelant le serveur. Elle bloque la rédaction des ordres quand ceux d'un tour ont déjà été envoyés et que le tour n'est pas achevé. utilise l'interface JSON précédemment mise en place
 
-* (projet externe) une interface par javafx ou autre est mise en place et un peu de code (servlet?) interroge le système python derrière en consultation, action (même périmètre qu'appli android) et aussi en administration. Utilise aussi l'accès JSON
+* ajouter ce qui manque à l'aspect administratif : un joueur est l'hôte de partie et peut accepter ou refuser des joueurs après le début de celle-ci (option à la création : accès libre ou pas) ainsi que les trucs qui sembleront de bon aloi (réfléchir à la situation)
+
+* ajouter ces options d'administration à l'appli 
+
+* (projet externe) une interface par javafx ou autre est mise en place et un peu de code (servlet?) interroge le système python derrière en consultation, action (même périmètre qu'appli android) avec l'accès JSON et interface d'administration requérant login et mot de passe d'un compte possédant le sudo.
