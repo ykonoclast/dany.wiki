@@ -30,4 +30,4 @@ Tous les résultats sont sortis en texte (pour le futur système de mail) et ens
 
 * ajouter ces options d'administration à l'appli 
 
-* (projet externe) une interface par javafx ou autre est mise en place et un peu de code (servlet?) interroge le système python derrière en consultation, action (même périmètre qu'appli android) avec l'accès JSON et interface d'administration protégée par login et mot de passe (et voir si l'échange peut-être crypté)
+* (projet externe) une interface par javafx ou autre est mise en place et un peu de code (servlet?) interroge le système python derrière en consultation, action (même périmètre qu'appli android) avec l'accès JSON et interface d'administration protégée par login et mot de passe (à régler à l'installation du serveur et voir si l'échange peut-être crypté, fournir un outil textuel pour modifier le login/mot de passe)
