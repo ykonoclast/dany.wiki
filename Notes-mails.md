@@ -1,0 +1,3 @@
+tester et utiliser en production un serveur custom (paramétrable par JSON) : suivre des instructions [de cette sorte](http://cnedelcu.blogspot.fr/2014/01/how-to-set-up-simple-mail-server-debian-linux.html): une base postfix/dovecot (avec spacedock.duckdns.org comme domaine)
+
+Pour le code Python partir sur le chapitre 13 de programming python pour le SMTP (en envoi) mais plutôt utiliser l'IMAP pour la réception afin d'avoir un thread qui surveille constamment l'arrivée de nouveaux mails et prendre des tutos du net pour cela (et peut être, oui, quand même tester avant avec le code pop3 de programming python avant pour résoudre les problèmes d'encodage utf8 et voir, toujours chapitre 13, pour employer le module email qui simplifie pas mal les choses)
