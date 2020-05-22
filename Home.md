@@ -2,7 +2,7 @@ Roadmap prévisionnelle :
 
 * un script en python capable de lire un fichier texte contenant une liste d'ordres pour diplomacy et optionnellemment un fichier JSON contenant la liste des provinces plus un indiquant si elles sont actuellement occupées ou pas (ce dernier est un placeholder, il sera rapidement remplacé par une base de données).
 Répond dans la console les positions finales des unités en fonction de si les ordres sont valides (dans la forme, l'applicabilité au unités indiquées et si la province existe) et de si ils passent (soutien non coupé etc.). On ne gère pas encore les clients séparément : on reçoit toutes les infos d'un tour.
-+ bison/flex pour grammaire (version permissive?)
++ ANTLR plutôt que bison/flex pour grammaire (version permissive?)
 
 * gestion des instances : on va interroger un autre script (vraisemblablement) qui lui va gérer via des tokens de parties des instances de celles-ci et stocker les infos d'emplacement (au début de la passe de mise à jour et à l'issue) dans une base SQLite.
 
